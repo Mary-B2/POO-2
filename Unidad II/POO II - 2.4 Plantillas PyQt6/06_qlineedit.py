@@ -17,6 +17,10 @@ columna = QVBoxLayout()
 # 2. Texto de ayuda: setPlaceholderText("Ingrese el nombre")
 # 3. Agregue a la columna un QLabel "Nombre:" y luego txt_nombre
 
+txt_nombre = QLineEdit()
+txt_nombre.setPlaceholderText("Ingrese el nombre")
+columna.addWidget(QLabel("Nombre:"))
+columna.addWidget(txt_nombre)   
 
 
 

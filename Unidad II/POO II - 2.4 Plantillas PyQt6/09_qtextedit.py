@@ -18,10 +18,22 @@ columna = QVBoxLayout()
 # 3. Función contar(): texto = txt_direccion.toPlainText()  <- no es text()
 # 4. Conecte el botón y agregue los 3 a la columna
 
+txt_direccion = QTextEdit()
+txt_direccion.setPlaceholderText("Ingrese la dirección")
+txt_direccion.setMaximumHeight(60)  
+btn = QPushButton("Contar caracteres")
+lbl = QLabel("")
 
+def contar():
+    texto = txt_direccion.toPlainText()
+    lbl.setText(f"Caracteres: {len(texto)}")
 
+btn.clicked.connect(contar)
 
-
+columna.addWidget(txt_direccion)
+columna.addWidget(btn)
+columna.addWidget(lbl)
+    
 # ================================================
 
 contenedor.setLayout(columna)

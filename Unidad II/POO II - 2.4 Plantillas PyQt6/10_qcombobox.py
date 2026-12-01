@@ -19,6 +19,13 @@ columna = QVBoxLayout()
 # 4. Conecte: cmb_tipo.currentIndexChanged.connect(cambio)
 # 5. Agregue cmb_tipo y lbl a la columna
 
+cmb_tipo = QComboBox()
+cmb_tipo.addItems(["Ahorros", "Corriente"])
+lbl = QLabel("Seleccionó: Ahorros") 
+cambio = lambda: lbl.setText(f"Seleccionó: {cmb_tipo.currentText()}")
+cmb_tipo.currentIndexChanged.connect(cambio)
+columna.addWidget(cmb_tipo)
+columna.addWidget(lbl)  
 
 
 

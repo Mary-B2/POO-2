@@ -16,9 +16,11 @@ formulario = QFormLayout()
 # 1. Cree txt_cedula y txt_nombre (QLineEdit)
 # 2. Agregue cada uno con formulario.addRow("Cédula:", txt_cedula) ...
 
+txt_cedula = QLineEdit()
+txt_nombre = QLineEdit()
 
-
-
+formulario.addRow("Cédula:", txt_cedula)
+formulario.addRow("Nombre:", txt_nombre)
 
 # ================================================
 

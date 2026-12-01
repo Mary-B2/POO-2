@@ -13,9 +13,12 @@ from PyQt6.QtWidgets import (QApplication, QMainWindow)
 # 4. Muéstrela con show()
 # 5. Inicie el ciclo de eventos: sys.exit(app.exec())
 
+app = QApplication(sys.argv)
+ventana = QMainWindow()
+ventana.setWindowTitle("Mi primera ventana")
+ventana.resize(400, 200)
+ventana.show()
 
-
-
-
+sys.exit(app.exec())
 # ================================================
 

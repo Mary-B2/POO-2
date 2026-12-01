@@ -19,7 +19,24 @@ columna = QVBoxLayout()
 # 3. Función revisar(): use isChecked() en los radios y en la casilla
 # 4. Conecte el botón; columna.addLayout(fila_genero) y agregue chk_terminos, btn y lbl
 
+rb_masculino = QRadioButton("Masculino")
+rb_femenino = QRadioButton("Femenino")
+fila_genero = QHBoxLayout()
+fila_genero.addWidget(rb_masculino)
+fila_genero.addWidget(rb_femenino)      
+chk_terminos = QCheckBox("Acepto los términos y condiciones")
+btn = QPushButton("Revisar")
+lbl = QLabel("")    
+def revisar():
+    genero = "Masculino" if rb_masculino.isChecked() else "Femenino" if rb_femenino.isChecked() else "No seleccionado"
+    terminos = "Aceptados" if chk_terminos.isChecked() else "No aceptados"
+    lbl.setText(f"Género: {genero}\nTérminos: {terminos}")
 
+btn.clicked.connect(revisar) 
+columna.addLayout(fila_genero)
+columna.addWidget(chk_terminos)
+columna.addWidget(btn)
+columna.addWidget(lbl)   
 
 
 

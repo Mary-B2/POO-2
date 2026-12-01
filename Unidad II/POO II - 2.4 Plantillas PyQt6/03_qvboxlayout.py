@@ -15,7 +15,13 @@ ventana.setWindowTitle("QVBoxLayout")
 # 3. Agregue 3 QLabel con addWidget
 # 4. contenedor.setLayout(columna)
 # 5. ventana.setCentralWidget(contenedor)
-
+contenedor = QWidget()
+columna = QVBoxLayout()
+columna.addWidget(QLabel("POO II"))
+columna.addWidget(QLabel("Estadística"))
+columna.addWidget(QLabel("BDD II"))
+contenedor.setLayout(columna)
+ventana.setCentralWidget(contenedor)    
 
 
 

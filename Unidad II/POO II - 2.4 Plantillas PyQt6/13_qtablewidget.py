@@ -18,8 +18,23 @@ columna = QVBoxLayout()
 # 2. Cree tabla = QTableWidget(0, 2) con encabezados ["N.º", "Nombre"]
 # 3. Función agregar(): fila = rowCount() -> insertRow(fila) -> setItem(fila, columna, QTableWidgetItem(texto))
 # 4. Conecte el botón y agregue los 3 a la columna
-
-
+txt_nombre = QLineEdit()
+txt_nombre.setPlaceholderText("Ingrese el nombre")
+btn_agregar = QPushButton("Agregar a la tabla")
+tabla = QTableWidget(0, 2)
+tabla.setHorizontalHeaderLabels(["N.º", "Nombre"])  
+def agregar():
+    nombre = txt_nombre.text()
+    if nombre:
+        fila = tabla.rowCount()
+        tabla.insertRow(fila)
+        tabla.setItem(fila, 0, QTableWidgetItem(str(fila + 1)))
+        tabla.setItem(fila, 1, QTableWidgetItem(nombre))
+        txt_nombre.clear()
+btn_agregar.clicked.connect(agregar)
+columna.addWidget(txt_nombre)
+columna.addWidget(btn_agregar)
+columna.addWidget(tabla)
 
 
 

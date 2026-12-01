@@ -17,7 +17,13 @@ contenedor = QWidget()
 # 3. Meta la fila en la columna con addLayout
 # 4. Agregue a la columna el QLabel "Pie de página"
 
-
+columna = QVBoxLayout()
+columna.addWidget(QLabel("TÍTULO"))
+fila = QHBoxLayout()
+fila.addWidget(QLabel("Opción A"))
+fila.addWidget(QLabel("Opción B"))
+columna.addLayout(fila)
+columna.addWidget(QLabel("Pie de página"))
 
 
 

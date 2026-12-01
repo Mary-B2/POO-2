@@ -18,7 +18,19 @@ columna = QVBoxLayout()
 # 3. Si no está vacía -> QMessageBox.information(...)
 # 4. Conecte el botón y agregue los 2 a la columna
 
+txt_cedula = QLineEdit()
+txt_cedula.setPlaceholderText("Cédula")
+btn = QPushButton("Validar")    
+def validar():
+    cedula = txt_cedula.text()
+    if not cedula:
+        QMessageBox.warning(ventana, "Advertencia", "La cédula no puede estar vacía")
+        return
+    QMessageBox.information(ventana, "Información", f"Cédula ingresada: {cedula}")
 
+btn.clicked.connect(validar)
+columna.addWidget(txt_cedula)
+columna.addWidget(btn)  
 
 
 

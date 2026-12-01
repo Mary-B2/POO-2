@@ -18,8 +18,19 @@ columna = QVBoxLayout()
 # 3. Escriba la función saludar(): lee txt_nombre y cambia lbl_resultado
 # 4. Conecte: btn_saludar.clicked.connect(saludar)   <- ¡sin paréntesis!
 
+txt_nombre = QLineEdit()
+btn_saludar = QPushButton("Saludar")
+lbl_resultado = QLabel("")
 
+def saludar():
+    nombre = txt_nombre.text()
+    lbl_resultado.setText(f"¡Hola, {nombre}!")
 
+btn_saludar.clicked.connect(saludar)
+
+columna.addWidget(txt_nombre)
+columna.addWidget(btn_saludar)
+columna.addWidget(lbl_resultado)
 
 # ================================================
 

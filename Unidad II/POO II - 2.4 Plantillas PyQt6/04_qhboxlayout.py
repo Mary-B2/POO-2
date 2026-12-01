@@ -14,6 +14,10 @@ contenedor = QWidget()
 # 1. Cree la fila: QHBoxLayout() (debe llamarse fila)
 # 2. Agregue 3 QLabel: Izquierda, Centro, Derecha
 
+fila = QHBoxLayout()
+fila.addWidget(QLabel("Izquierda"))
+fila.addWidget(QLabel("Centro"))
+fila.addWidget(QLabel("Derecha"))
 
 
 
