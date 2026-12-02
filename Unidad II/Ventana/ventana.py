@@ -10,7 +10,7 @@ CARPETA = Path(__file__).parent
 class VentanaPrincipal(QMainWindow):
     def __init__(self):
         super().__init__()
-        # Ruta completa al .ui: funciona desde cualquier carpeta
+        
         loadUi(str(CARPETA / "ventana_principal.ui"), self)
 
         self.txt_Direccion.setPlaceholderText("Ingrese su direccion")
@@ -35,7 +35,7 @@ class VentanaPrincipal(QMainWindow):
         else:
             acepto = "No acepto los terminos"
 
-        # El orden debe coincidir con los encabezados de la tabla
+       
         datos = [
             self.txt_Nombre.text(),
             self.txt_Apellido.text(),
@@ -61,7 +61,7 @@ class VentanaPrincipal(QMainWindow):
         self.txt_Celular.clear()
         self.txt_Direccion.clear()
         self.cbx_estado_civil.setCurrentIndex(-1)
-        # Para desmarcar radios exclusivos hay que quitar la exclusividad un momento
+      
         for rb in (self.rd_Masculino, self.rb_Femenino):
             rb.setAutoExclusive(False)
             rb.setChecked(False)
