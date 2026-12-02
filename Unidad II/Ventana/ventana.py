@@ -18,7 +18,7 @@ class VentanaPrincipal(QMainWindow):
         self.cbx_estado_civil.setPlaceholderText("Seleccione una opcion")
         self.tabla.horizontalHeader().setSectionResizeMode(QHeaderView.ResizeMode.Stretch)
 
-        # Señal → función
+        
         self.btn_Guardar.clicked.connect(self.guardar)
         self.btn_Limpiar.clicked.connect(self.limpiar)
 
