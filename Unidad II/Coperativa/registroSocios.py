@@ -84,8 +84,12 @@ def limpiar():
     txt_celular.clear()
     txt_direccion.clear()
     cbx_tipo_cuenta.setCurrentIndex(0)
+    rb_masculino.setAutoExclusive(False)
+    rb_femenino.setAutoExclusive(False)
     rb_masculino.setChecked(False)
     rb_femenino.setChecked(False)
+    rb_masculino.setAutoExclusive(True)
+    rb_femenino.setAutoExclusive(True)
     chk_terminos.setChecked(False)
 
 def eliminar():
