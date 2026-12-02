@@ -33,7 +33,7 @@ btn_eliminar = QPushButton("Eliminar")
 lbl_total = QLabel("Total de socios: 0")
 rb_masculino = QRadioButton("Masculino")
 rb_femenino = QRadioButton("Femenino")
-chbx_terminos = QCheckBox("Acepta términos y condiciones")
+chk_terminos = QCheckBox("Acepta términos y condiciones")
 tabla = QTableWidget(0, 8)
 tabla.setHorizontalHeaderLabels(["Cédula","Nombres", "Apellidos", "Celular","Dirección", "Tipo de Cuenta", "Género", "Acepta términos"])
 
@@ -64,7 +64,7 @@ def guardar():
     else:
         genero = "No escogió"
     acepto=""
-    if chbx_terminos.isChecked():
+    if chk_terminos.isChecked():
         acepto="Sí acepto los términos"
     else: 
         acepto="No acepto los términos"
@@ -84,13 +84,9 @@ def limpiar():
     txt_celular.clear()
     txt_direccion.clear()
     cbx_tipo_cuenta.setCurrentIndex(0)
-    rb_masculino.setAutoExclusive(False)
-    rb_femenino.setAutoExclusive(False)
     rb_masculino.setChecked(False)
     rb_femenino.setChecked(False)
-    rb_masculino.setAutoExclusive(True)
-    rb_femenino.setAutoExclusive(True)
-    chbx_terminos.setChecked(False)
+    chk_terminos.setChecked(False)
 
 def eliminar():
     fila = tabla.currentRow()
@@ -118,7 +114,7 @@ l_generos.addWidget(rb_femenino)
 l_generos.addWidget(rb_masculino)
 
 columna.addLayout(formulario)
-columna.addWidget(chbx_terminos)
+columna.addWidget(chk_terminos)
 columna.addLayout(l_horizontal)
 columna.addWidget(tabla)
 columna.addWidget(lbl_total)
