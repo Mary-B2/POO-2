@@ -9,7 +9,7 @@ from vista import VentanaLaboratorio
 CARPETA = Path(__file__).resolve().parent
 app=QApplication(sys.argv)
 app.setStyle("Fusion")
-estilos=(CARPETA/"estilos.qss").read_text(enconding="utf-8")
+estilos=(CARPETA/"estilo.qss").read_text(encoding="utf-8")
 extra = CARPETA / "estilo_extra.qss"       
 if extra.exists():
     estilos += "\n" + extra.read_text(encoding="utf-8")
