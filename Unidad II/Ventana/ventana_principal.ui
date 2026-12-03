@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>943</width>
+    <width>859</width>
     <height>566</height>
    </rect>
   </property>
@@ -23,7 +23,7 @@ background-color: rgb(170, 0, 127);</string>
      <rect>
       <x>10</x>
       <y>30</y>
-      <width>891</width>
+      <width>841</width>
       <height>381</height>
      </rect>
     </property>
@@ -308,7 +308,7 @@ color: rgb(0, 0, 0);</string>
      <rect>
       <x>10</x>
       <y>420</y>
-      <width>901</width>
+      <width>841</width>
       <height>121</height>
      </rect>
     </property>
