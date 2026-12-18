@@ -15,6 +15,7 @@ class Obra:
             else: 
                 self.butacas -= cantidad
                 return True
+                
     def __str__(self):
             return f"Codigo: {self.codigo:<10} Titulo: {self.titulo:<30} Precio: {self.precio:<10.2f} Butacas: {self.butacas}"
 
